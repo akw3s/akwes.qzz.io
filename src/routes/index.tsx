@@ -7,6 +7,7 @@ import { getYouTubeStatus, type YTStatus } from "@/lib/youtube.functions";
 import { getSpotifyNow, type SpotifyNow } from "@/lib/spotify.functions";
 import { getGitHubRepos, type GHRepo } from "@/lib/github.functions";
 import { SOCIAL } from "@/lib/config";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const twitchQ = queryOptions({
   queryKey: ["twitch"],
@@ -71,6 +72,7 @@ function Nav() {
           <a href="#now" className="hover:text-foreground transition-colors">Now</a>
           <a href="#videos" className="hover:text-foreground transition-colors">Videos</a>
           <a href="#projects" className="hover:text-foreground transition-colors">Projects</a>
+          <ThemeToggle />
         </nav>
       </div>
     </header>
