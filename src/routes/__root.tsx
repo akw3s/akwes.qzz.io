@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "akwes." },
+      { name: "description", content: "Stream Status Hub displays live streaming status from YouTube and Twitch, alongside recent videos and projects." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "akwes." },
+      { property: "og:description", content: "Stream Status Hub displays live streaming status from YouTube and Twitch, alongside recent videos and projects." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "akwes." },
+      { name: "twitter:description", content: "Stream Status Hub displays live streaming status from YouTube and Twitch, alongside recent videos and projects." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a7c71321-59e0-4a5c-a89d-90892cb51516/id-preview-c8f3cac8--a50a91e3-89a5-4539-a241-5b786cffdc85.lovable.app-1781779674378.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a7c71321-59e0-4a5c-a89d-90892cb51516/id-preview-c8f3cac8--a50a91e3-89a5-4539-a241-5b786cffdc85.lovable.app-1781779674378.png" },
     ],
     links: [
       {
