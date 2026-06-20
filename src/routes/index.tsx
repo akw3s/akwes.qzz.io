@@ -33,9 +33,9 @@ const ghQ = queryOptions({
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: `${SOCIAL.name} — portfolio` },
+      { title: `${SOCIAL.name} - portfolio` },
       { name: "description", content: `${SOCIAL.name}'s portfolio. Live status on YouTube & Twitch, currently playing on Spotify, recent videos and projects.` },
-      { property: "og:title", content: `${SOCIAL.name} — portfolio` },
+      { property: "og:title", content: `${SOCIAL.name} - portfolio` },
       { property: "og:description", content: `Live on YouTube & Twitch, currently playing on Spotify, recent videos and projects.` },
     ],
   }),
